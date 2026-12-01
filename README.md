@@ -10,23 +10,6 @@ basé sur des **matrices de co-visitation**.
 
 ---
 
-## 📑 Table des matières
-
-1. [Contexte du projet](#-1-contexte-du-projet)
-2. [Le problème à résoudre](#-2-le-problème-à-résoudre)
-3. [Les données](#-3-les-données)
-4. [La métrique d'évaluation](#-4-la-métrique-dévaluation)
-5. [La méthode : co-visitation](#-5-la-méthode--co-visitation)
-6. [Structure du dépôt](#-6-structure-du-dépôt)
-7. [Installation et prérequis](#-7-installation-et-prérequis)
-8. [Utilisation](#-8-utilisation)
-9. [Résultats](#-9-résultats)
-10. [Limites](#-10-limites)
-11. [Pistes d'amélioration](#-11-pistes-damélioration)
-12. [Problèmes fréquents](#-12-problèmes-fréquents)
-13. [Références](#-13-références)
-14. [Données et licence](#-14-données-et-licence)
-
 ---
 
 ## 🎯 1. Contexte du projet
@@ -262,17 +245,6 @@ Soumission faite en mode **QUICK** (1 million de sessions de train) :
 
 ---
 
-## ⚠️ 10. Limites
-
-- **Pas de validation locale** : le score n'est connu qu'après soumission.
-- **Échantillon du train** : en mode `QUICK`, seul 1 million de sessions sur
-  12,9 millions est utilisé pour construire les matrices.
-- **Paniers = commandes** : les deux listes sont identiques, alors que les
-  produits mis au panier et ceux commandés ne sont pas exactement les mêmes.
-- **Paramètres choisis à la main** (poids, fenêtres de temps, nombre de voisins),
-  sans optimisation systématique.
-- **Vitesse** : pandas et des boucles Python rendent le mode `FULL` lent.
-- **Pas d'apprentissage supervisé** : aucun modèle n'apprend à classer les candidats.
 
 ---
 
@@ -290,15 +262,6 @@ Soumission faite en mode **QUICK** (1 million de sessions de train) :
 
 ---
 
-## 📚 12. Problèmes fréquents
-
-| Message / symptôme | Cause probable | Solution |
-|---|---|---|
-| `FileNotFoundError` sur `/kaggle/input/...` | données non ajoutées, ou chemin différent | Ajoute la compétition dans **Input** et vérifie avec `os.listdir('/kaggle/input')`. Sur Kaggle, le chemin peut être `/kaggle/input/competitions/otto-recommender-system` |
-| `NameError: name 'xxx' is not defined` | cellules lancées dans le désordre | Exécute les cellules de haut en bas |
-| Notebook qui plante ou redémarre (mémoire) | trop de données | Augmente `--parts`, diminue `train_sessions` ou `chunk_sessions` |
-| Commit très long à démarrer | accélérateur GPU choisi | Choisis **Run without an accelerator** |
-| `submission.csv` refusé | mauvais format | Relance le script, la vérification de format indique le problème |
 
 ---
 
@@ -325,6 +288,4 @@ Soumission faite en mode **QUICK** (1 million de sessions de train) :
 
 ## 👤 Auteur
 
-**Ton nom** – [GitHub](https://github.com/TON_NOM) – [Kaggle](https://www.kaggle.com/TON_NOM)
-
-*N'hésite pas à ouvrir une issue pour toute question ou suggestion.*
+**Omar** 
