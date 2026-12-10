@@ -9,7 +9,7 @@ basé sur des **matrices de co-visitation**.
 ![Score](https://img.shields.io/badge/Score%20priv%C3%A9-0.5582-brightgreen)
 
 ---
-# Video  : https://drive.google.com/file/d/11Vzh8uTo5WVftJ7KOl25Gm2V-8rlY1yW/view?usp=drive_link
+# Video  : https://drive.google.com/file/d/1q79r-zn_VbA6ZHFtVOJ0SB1uKMhlZAe2/view?usp=drive_link
 ---
 
 ## 🎯 1. Contexte du projet
