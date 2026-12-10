@@ -3,7 +3,7 @@
 Système de recommandation pour la compétition Kaggle
 [**OTTO – Multi-Objective Recommender System**](https://www.kaggle.com/competitions/otto-recommender-system),
 basé sur des **matrices de co-visitation**.
-
+**Video ** : https://drive.google.com/file/d/11Vzh8uTo5WVftJ7KOl25Gm2V-8rlY1yW/view?usp=drive_link
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Kaggle](https://img.shields.io/badge/Kaggle-OTTO-20BEFF)
 ![Score](https://img.shields.io/badge/Score%20priv%C3%A9-0.5582-brightgreen)
